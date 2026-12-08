@@ -72,6 +72,7 @@ $call = PingoLine::createOrderCall([
     'customer_name' => 'Rahim Ahmed',
     'amount'        => 1450.00,
     'currency'      => 'BDT',
+    'items'         => [['name' => 'Cotton Panjabi', 'quantity' => 1]], // read out when Dynamic Voice is on
     'language'      => 'bn', // 'bn' or 'en'
     'send_sms'      => true, // Send SMS if customer doesn't pick up
     'sms_message'   => 'Dear customer, please confirm your order at our website.',

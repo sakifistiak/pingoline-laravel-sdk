@@ -51,6 +51,7 @@ class PingoLineClient
      *     customer_name?: string,
      *     amount?: float|int,
      *     currency?: string,
+     *     items?: array<int, array{name: string, quantity?: int}>,
      *     language?: 'bn'|'en',
      *     callback_url?: string,
      *     send_sms?: bool,
